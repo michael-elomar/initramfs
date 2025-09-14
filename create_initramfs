@@ -1,0 +1,11 @@
+#! /bin/bash
+
+SCRIPT_DIR=$1
+STAGING_DIR=$2
+FINAL_DIR=$3
+
+chmod +x $SCRIPT_DIR/init
+cp -a $SCRIPT_DIR/init $STAGING_DIR
+# mkdir -p $ROOT_FS/boot/grub
+# cp -a $SCRIPT_DIR/grub.cfg $ROOT_FS/boot/grub/grub.cfg
+#
